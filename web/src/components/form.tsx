@@ -31,7 +31,7 @@ export function FormRow({
 
 function Hint({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <span className="group relative ml-1.5 inline-flex">
+    <span className="group/hint relative ml-1.5 inline-flex">
       <button
         type="button"
         aria-label={label}
@@ -41,7 +41,7 @@ function Hint({ label, children }: { label: string; children: ReactNode }) {
       </button>
       <span
         role="tooltip"
-        className="invisible absolute top-full left-0 z-20 mt-1.5 w-72 max-w-[calc(100vw-2rem)] rounded-lg border border-border bg-surface-2 p-3 text-xs font-normal text-fg opacity-0 shadow-lg transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+        className="invisible absolute top-full left-0 z-20 mt-1.5 w-72 max-w-[calc(100vw-2rem)] rounded-lg border border-border bg-surface-2 p-3 text-xs font-normal text-fg opacity-0 shadow-lg transition-opacity group-focus-within/hint:visible group-focus-within/hint:opacity-100 group-hover/hint:visible group-hover/hint:opacity-100"
       >
         {children}
       </span>

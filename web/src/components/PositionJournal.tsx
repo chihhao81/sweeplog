@@ -110,7 +110,7 @@ export function PositionJournal({ position, options }: { position: Position; opt
       </FormRow>
 
       {/* Always available; opens by itself once something is filled in. */}
-      <details className="group rounded-md border border-border/60 p-3" open={hasAfterExit(original)}>
+      <details className="rounded-md border border-border/60 p-3" open={hasAfterExit(original)}>
         <summary className="cursor-pointer text-xs font-medium text-accent">出場後（選填）</summary>
         <div className="mt-3 grid gap-4 md:grid-cols-2">
           <FormRow label="掃過停損幾點" hint="價格超過停損（或移動後的停損）幾點才回頭。不是被掃出場的就留空。">
